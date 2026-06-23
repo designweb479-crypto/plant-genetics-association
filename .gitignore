@@ -1,25 +1,47 @@
 # CakePHP 3
+# ===== فایل‌های حساس =====
+config.php
+*.log
+*.tmp
+*.cache
 
-/vendor/*
-/config/app.php
+# ===== فایل‌های سیستمی =====
+.DS_Store
+Thumbs.db
+desktop.ini
 
-/tmp/cache/models/*
-!/tmp/cache/models/empty
-/tmp/cache/persistent/*
-!/tmp/cache/persistent/empty
-/tmp/cache/views/*
-!/tmp/cache/views/empty
-/tmp/sessions/*
-!/tmp/sessions/empty
-/tmp/tests/*
-!/tmp/tests/empty
+# ===== پوشه‌های آپلود =====
+uploads/
 
-/logs/*
-!/logs/empty
+# ===== محیط توسعه =====
+.vscode/
+.idea/
+# ===== پوشه‌های آپلود =====
+uploads/
+users_data/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.pdf
+*.mp4
+*.zip
 
-# CakePHP 2
+# ===== پوشه‌های ادمین =====
+admin/
 
-/app/tmp/*
-/app/Config/core.php
-/app/Config/database.php
-/vendors/*
+# ===== فایل‌های حساس =====
+config.php
+*.log
+*.tmp
+*.cache
+
+# ===== فایل‌های سیستمی =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== محیط توسعه =====
+.vscode/
+.idea/

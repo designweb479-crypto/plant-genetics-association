@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin_panel/
+Disallow: /uploads/
+Disallow: /includes/
+Disallow: /sessions/
+Disallow: /users_data/
+
+Sitemap: https://plantgenoteamgau.ir/sitemap.php
+Host: plantgenoteamgau.ir
